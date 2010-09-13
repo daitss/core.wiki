@@ -1,6 +1,6 @@
 The whole point is to minimize surprise to the others, not meant to be code-nazi propaganda. Don't worry about specs being able to pass on: retsina, someone else's machine, darchive, smartphone, etc. Just get everything to pass on your macbook.
 
-spec means specs/features/whatever.
+*spec(s)* means specs/features/whatever.
 
 h1. all specs pass
 

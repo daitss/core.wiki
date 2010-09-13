@@ -4,10 +4,11 @@ spec means specs/features/whatever.
 
 h1. all specs pass
 
-Run all specs, if any fail, **don't push**, do one of the following:
+Run all specs, if any fail, **don't push to master**, do one of the following:
 # fix the code
 # make it pending
 # remove the spec
+# move it to a branch for safe keeping, branches can be shared if needed!
 # at the very least put a commit note stating that this commit is busted and why you committed it.
 
 h1. performance hits are managed

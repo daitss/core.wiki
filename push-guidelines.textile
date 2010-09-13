@@ -10,9 +10,7 @@ Run all specs, if any fail, **don't push**, do one of the following:
 
 h1. performance hits are managed
 
-h3. we need a time for cucumber
-
-Current acceptable times:
+h3. Current acceptable times:
 
 | rspec | 160 seconds |
 | cucumber | **TODO** |

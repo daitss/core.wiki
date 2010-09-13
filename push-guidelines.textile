@@ -1,0 +1,19 @@
+the whole point is to minimize surprise to the others, not meant to be code-nazi propaganda. spec means specs/features/whatever
+
+h1. all specs pass (as you can tell on your macbook)
+
+Run all specs, if any fail, **don't push**, do one of the following:
+# fix the code
+# make it pending
+# remove the spec
+# at the very least put a commit note stating that this commit is busted and why you committed it.
+
+h1. performance hits are managed
+
+h3. TODO we need a time for cucumber
+
+Current acceptable spec time is on the order of **250 s** (anything less is OK). If a commit takes longer to run then **profile** to find out why.
+# increase the acceptable spec time if warranted
+# fix the slow code
+
+this only applies to changes in existing specs, not new ones.

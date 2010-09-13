@@ -11,14 +11,14 @@ Run all specs, if any fail, **don't push to master**, do one of the following:
 # move it to a branch for safe keeping, branches can be shared if needed!
 # at the very least put a commit note stating that this commit is busted and why you committed it.
 
-h1. performance hits are managed
+h1. manage performance hits
 
 h3. Current acceptable times:
 
-| rspec | 160 seconds |
-| cucumber | **TODO** |
+| rspec | 160 s |
+| cucumber | 6m 40s |
 
- If a commit takes longer to run then **profile** to find out why.
+If a commit takes longer than acceptable then **don't push to master** and **profile** to find out why.
 # increase the acceptable spec time if warranted
 # fix the slow code
 

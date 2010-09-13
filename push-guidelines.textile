@@ -12,7 +12,7 @@ h1. performance hits are managed
 
 h3. TODO we need a time for cucumber
 
-Current acceptable spec time is on the order of **250 s** (anything less is OK). If a commit takes longer to run then **profile** to find out why.
+Current acceptable spec time is on the order of **160 s** (anything less is OK). If a commit takes longer to run then **profile** to find out why.
 # increase the acceptable spec time if warranted
 # fix the slow code
 

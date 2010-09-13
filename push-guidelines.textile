@@ -15,7 +15,7 @@ h1. manage performance hits
 
 h3. Current acceptable times:
 
-| rspec | 160 s |
+| rspec | 285 s |
 | cucumber | 6m 40s |
 
 If a commit takes longer than acceptable then **don't push to master** and **profile** to find out why.

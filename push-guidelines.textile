@@ -1,6 +1,8 @@
-the whole point is to minimize surprise to the others, not meant to be code-nazi propaganda. spec means specs/features/whatever
+the whole point is to minimize surprise to the others, not meant to be code-nazi propaganda. Don't worry about specs being able to pass on: retsina, someone else's machine, darchive, smartphone, etc. Just get everything to pass on your macbook.
 
-h1. all specs pass (as you can tell on your macbook)
+spec means specs/features/whatever.
+
+h1. all specs pass
 
 Run all specs, if any fail, **don't push**, do one of the following:
 # fix the code

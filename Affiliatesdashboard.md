@@ -1,1 +1,2 @@
-[[affiliatesdashboard.png]]
+[[./affiliatesdashboard.png]]
+[[/path/to/image.png]]

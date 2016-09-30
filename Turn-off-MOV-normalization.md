@@ -3,11 +3,16 @@
 * In daitss-config.yml file, change the skip-undefied under the core.fcla.edu setting -> transform_service to true:
     skip_undefined:          true  
 * In daitss-config.yml, comment out the following line in transform.fcla.edu (adding the # comment out the line)
-    #    mov_norm:
-    #        instruction:             /usr/bin/lqt_transcode -ac rawaudio -vc mjpa $INPUT_FILE$ $OUTPUT_FILE$
-    #        extension:               .mov
-    #        identifier:              mov/norm/v0.1.1
-    #        software:                libquicktime 1.2.4, depends_lib gettext, jpeg, libiconv, libpng, zlib, ffmpeg, faac, faad2, libvorbis, libogg, lame    
+    
+    \#    mov_norm:
+
+    \#        instruction:             /usr/bin/lqt_transcode -ac rawaudio -vc mjpa $INPUT_FILE$ $OUTPUT_FILE$
+
+    \#        extension:               .mov
+
+    \#        identifier:              mov/norm/v0.1.1
+
+    \#        software:                libquicktime 1.2.4, depends_lib gettext, jpeg, libiconv, libpng, zlib, ffmpeg, faac, faad2, libvorbis, libogg, lame    
 
 * start daitss
 

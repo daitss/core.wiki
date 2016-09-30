@@ -1,4 +1,4 @@
-Occasionally, there is a problem with clamd that prevent packages being archived. If production staffs confirm this is false positive, one way is to  set up DAITSS to not use clamd, this is done by setting the clamd to true in the daitss config file, like the following
+Occasionally, there is a problem with clamd that prevent packages being archived. If production staffs confirm this is false positive, one way is to  set up DAITSS to not use clamd, this is done by setting the clamd to false in the daitss config file, like the following
 
 viruscheck.fda.org:
 
